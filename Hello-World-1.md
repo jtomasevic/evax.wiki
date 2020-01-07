@@ -1,4 +1,3 @@
-Welcome to the evax wiki!
 ```javascript
 import React from 'react';
 import { createStore } from '../../lib';
