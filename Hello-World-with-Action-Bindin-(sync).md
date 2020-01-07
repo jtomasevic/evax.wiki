@@ -16,8 +16,10 @@ const lotterySubmit = (userName, lotteryTicketNo) => {
 };
 // create ui element
 const HelloWorld = () => {
-    // eslint-disable-next-line no-unused-vars
     const [store, LotterySubmit] = useLottery(lotterySubmit);
+    // bind action arguments in the same order as action signature.
+    // in this case lotterSubmit has arguments (userName, lotteryTicketNo) see above.
+    // bindActionProps will create function ready to pick up values from ui and to invoke action, so it's easy to bind to UI.
     const submit = bindActionProps(LotterySubmit,
         'user.userName',
         'user.lotteryNo');
@@ -40,4 +42,5 @@ const HelloWorld = () => {
     );
 };
 export default HelloWorld;
+```
 ```
